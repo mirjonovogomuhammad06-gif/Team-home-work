@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.header{
+    display: flex;
+    max-width: 1200px ;
+    margin: auto;
+    justify-content: end;
+    align-items: center;
+    gap: 300px;
+}
+.text{
+    display: flex;
+    gap: 50px;
+}
+.bt_header{
+    border: none;
+    background-color: rgba(36, 171, 112, 1);
+    color: white;
+    border-radius: 100px;
+    padding: 15px 20px;
+}
