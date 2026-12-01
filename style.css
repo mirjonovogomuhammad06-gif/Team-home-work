@@ -9,6 +9,7 @@
     justify-content: end;
     align-items: center;
     gap: 300px;
+    padding: 30px 0;
 }
 .text{
     display: flex;
@@ -20,4 +21,62 @@
     color: white;
     border-radius: 100px;
     padding: 15px 20px;
+}
+.section1{
+    display: flex;
+    max-width: 1200px;
+    background-color: rgba(36, 171, 112, 0.04);
+    margin: auto;
+    justify-content: space-between;
+    border-radius: 55px 55px 0 0;
+    align-items: center;
+    flex-wrap: wrap;
+    position: relative;
+}
+.left h1{
+    font-size: 64px;
+}
+.left p{
+    font-size: 20px;
+}
+.left{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding-left: 50px;    
+}
+.box{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.box_bottom{
+    display: flex;
+    align-items: center;
+    background-color: rgb(231, 229, 229);
+    gap: 30px;
+    border-radius: 280px;
+    width: fit-content;
+    position: absolute;
+    bottom: 60px;
+    left: 130px;
+    box-shadow: 0 1px 20px rgb(189, 187, 187);
+}
+
+.box_in_bottom{
+   display: flex;
+   align-items: start;
+   gap: 10px;
+   padding-left: 20px;
+}
+.bt_poisk{
+    border-radius: 280px;
+    padding: 30px 30px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: rgba(36, 171, 112, 1);
+    color: white;
+    border: none;
+    
 }
