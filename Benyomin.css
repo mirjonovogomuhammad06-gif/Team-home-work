@@ -64,3 +64,62 @@ header{
     display: flex;
     justify-content:flex-end;
 }
+.section2{
+    margin:auto;
+    max-width: 1200px;
+    margin-top: 100px;
+}
+.top{
+    display: flex;
+    justify-content:space-between;
+    align-items:self-end;
+}
+.button3{
+    background-color:#24AB701A;
+    border:none;
+    color: #24AB70;
+    padding: 15px 20px;
+    border-radius: 280px;
+}
+.iu h2{
+    font-size: 40px;
+    color:#000000;
+}
+.iu p{
+    font-size: 16px;
+    color: #555555;
+}
+.inbox{
+    border-radius: 16px;
+   background-color: #FAFAFA;
+    width: 380px;
+    padding-bottom: 45px;
+}
+.ew{
+    display: flex;
+    gap: 20px;
+    padding: 0 20px;
+}
+.z{
+    font-size: 20px;
+    color: #222222;
+    margin-bottom: 15px;
+    padding: 0 20px;
+}
+.y{
+    color: #24AB70;
+    font-size: 15px;
+    margin-bottom: 12px;
+    margin-top: 20px;
+    padding: 0 20px;
+}
+.box{
+    margin-top: 40px;
+    margin-bottom: 100px;
+    display: flex;
+    justify-content:space-between;
+}
+.ijj{
+    width: 380px;
+    
+}
