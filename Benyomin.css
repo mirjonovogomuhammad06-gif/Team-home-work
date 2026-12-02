@@ -203,3 +203,15 @@ span{
     font-size: 18px;
     color: #0C1623;
 }
+.section5{
+    margin:auto;
+    max-width: 1200px;
+    display: flex;
+    gap: 60px;
+    align-items:center;
+    background-color: #24AB701A;
+    width: 1200px;
+    height: 490px;
+    border-radius: 12px;
+    margin-bottom: 100px;
+}
