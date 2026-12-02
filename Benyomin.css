@@ -215,3 +215,47 @@ span{
     border-radius: 12px;
     margin-bottom: 100px;
 }
+.section6{
+    margin: auto;
+    max-width: 1200px;
+    position: relative;
+    margin-bottom: 50px;
+}
+.section6 img{
+    width: 1200px;
+    height: 590px;
+    /* position: relative; */
+
+}
+.into{
+    background-color: white;
+    width: 1000px;
+    position: absolute;
+    top: 410px;
+    left: 50px;
+    padding: 30px 50px;
+    border-radius: 16px;
+    display: flex;
+    justify-content: space-between;
+}
+.send{
+    display: flex;
+    height: 46px;
+    border-radius: 16px;
+    margin-top: 35px;
+    background-color: #FAFAFA;
+    
+}
+.inp{
+  border: none;
+   background-color: #FAFAFA;
+    border-radius: 50px;
+    padding: 15px 15px;
+}
+.button5{
+    color: white;
+    padding: 15px 20px;
+    border-radius: 50px;
+    background-color: #24AB70;
+    border: none;
+}
