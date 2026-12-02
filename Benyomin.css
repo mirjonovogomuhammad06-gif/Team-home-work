@@ -123,3 +123,32 @@ header{
     width: 380px;
     
 }
+.section3{
+    margin:auto;
+    max-width: 1200px;
+    display: flex;
+   gap: 60px;
+    align-items:center;
+    background-color: #F4FBF8;
+    border-radius: 12px;
+    margin-bottom: 100px;
+    
+}
+.left1 h2{
+    font-size: 40px;
+    color:#000000;
+    margin-bottom: 20px;
+}
+.left1 p{
+    font-size: 15px;
+    color: #555555;
+}
+.button4{
+    color: white;
+    background-color: #24AB70;
+    border:none;
+    padding: 15px 23px;
+    border-radius: 35px;
+    margin-top: 40px;
+}
+
