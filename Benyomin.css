@@ -151,4 +151,55 @@ header{
     border-radius: 35px;
     margin-top: 40px;
 }
-
+span{
+    color: #24AB70;
+}
+.section4{
+    margin:auto;
+    max-width: 1200px;
+    display: flex;
+    justify-content:space-between;
+    margin-bottom: 80px;
+}
+.hhh{
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    margin-bottom: 16px;
+}
+.sel{
+    width: 650px;
+    border-radius: 6px;
+    border: 1px solid grey;
+    padding: 25px;
+    margin-bottom: 20px;
+}
+.sel1{
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    width: 650px;
+    border: 1px solid grey;
+    padding: 15px 25px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+.right1 h1{
+    font-size: 48px;
+}
+.right1 p{
+    font-size: 16px;
+    color: #101C26CC;
+}
+.hhh h3{
+    font-size: 20px;
+    color: #0C1623;
+}
+.sel p{
+    font-size: 16px;
+    color: #1D263AE5;
+}
+.sel1 p{
+    font-size: 18px;
+    color: #0C1623;
+}
